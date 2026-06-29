@@ -1,0 +1,306 @@
+canonical_identifier: bkk:krp/KR3eq047/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eq047/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 醫易通說
+  identifiers:
+    krp: KR3eq047
+  tags:
+    kr-categories: KR3eq
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eq047.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 1, filename: KR3eq047_001-jc.yaml, hash: 'sha256:2ae38f1b35c1aa062755d8d6ff51289be26a283b95453dd1c1f8dae4ce2233de'}
+  - {seq: 3, filename: KR3eq047_003-jc.yaml, hash: 'sha256:983e95ca892fc2b6f8aecf5d897ee11a7072e7ceb122b7aa67370120a61210fc'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3eq047_001-jc.markers.yaml, hash: 'sha256:44d4ffe1e2f0498c74abbd98a1247d916b4a80fdd95df0addf11d76f845705b5'}
+  - {seq: 3, role: markers, filename: assets/KR3eq047_003-jc.markers.yaml, hash: 'sha256:7a91a7cf964c8d7b70c44b9df9c7e68a4191ad34c3ddf5add88a02e500777069'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3eq047_jc_001-d2.h1s1
+    span:
+    - body
+    - 0
+    - 17416
+  label: 上卷
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eq047_jc_001-d2d2
+    span:
+    - body
+    - 2
+    - 320
+  label: 緣起
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq047_jc_001-d2d3
+    span:
+    - body
+    - 320
+    - 880
+  label: 考辨
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq047_jc_001-d2d4
+    span:
+    - body
+    - 880
+    - 1288
+  label: 總綱
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq047_jc_001-d2d5
+    span:
+    - body
+    - 1288
+    - 1968
+  label: 太極
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq047_jc_001-d2d6
+    span:
+    - body
+    - 1968
+    - 2508
+  label: 兩儀
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq047_jc_001-d2d7
+    span:
+    - body
+    - 2508
+    - 2646
+  label: 四象
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq047_jc_001-d2d8
+    span:
+    - body
+    - 2646
+    - 9392
+  label: 先天八卦
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq047_jc_001-d2d9
+    span:
+    - body
+    - 9392
+    - 12112
+  label: 天干
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq047_jc_001-d2d10
+    span:
+    - body
+    - 12112
+    - 16979
+  label: 地支
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq047_jc_001-d2d11
+    span:
+    - body
+    - 16979
+    - 17416
+  label: 花甲
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3.h1s1
+    span:
+    - body
+    - 0
+    - 14239
+  label: 下卷
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d2
+    span:
+    - body
+    - 2
+    - 3678
+  label: 後天八卦
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d3
+    span:
+    - body
+    - 3678
+    - 4532
+  label: 八卦方位
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d4
+    span:
+    - body
+    - 4532
+    - 5162
+  label: 八卦取象
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d5
+    span:
+    - body
+    - 5162
+    - 6216
+  label: 人身八卦
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d6
+    span:
+    - body
+    - 6216
+    - 6743
+  label: 重卦
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d7
+    span:
+    - body
+    - 6743
+    - 7690
+  label: 六子
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d8
+    span:
+    - body
+    - 7690
+    - 8719
+  label: 闢卦
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d9
+    span:
+    - body
+    - 8719
+    - 9273
+  label: 月候
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d10
+    span:
+    - body
+    - 9273
+    - 10108
+  label: 交易
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d11
+    span:
+    - body
+    - 10108
+    - 10316
+  label: 變易
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d12
+    span:
+    - body
+    - 10316
+    - 10488
+  label: 不易
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d13
+    span:
+    - body
+    - 10488
+    - 10844
+  label: 互卦
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d14
+    span:
+    - body
+    - 10844
+    - 11359
+  label: 爻位
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d15
+    span:
+    - body
+    - 11359
+    - 11944
+  label: 序卦
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d16
+    span:
+    - body
+    - 11944
+    - 12929
+  label: 雜卦
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq047_jc_003-d3d17
+    span:
+    - body
+    - 12929
+    - 14239
+  label: 引伸
+  type: section
+  level: 2
+hash: sha256:d4ebbceccafa9caf7934bfad3a3e3f5eabc48a5b5c59af1247a8649f13326965
